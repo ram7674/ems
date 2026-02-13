@@ -1,83 +1,90 @@
+import { useEffect, useState } from "react";
 import SummaryCard from "../SummaryCard/SummaryCard";
 import "./AdminSummary.css";
-import { FaUsers, FaBuilding, FaMoneyBill, FaFileAlt, FaCheckCircle, FaClock, FaTimesCircle } from "react-icons/fa";
+
+import {
+  FaUsers,
+  FaBuilding,
+  FaFileAlt,
+  FaCheckCircle,
+  FaClock,
+  FaTimesCircle,
+} from "react-icons/fa";
 
 const AdminSummary = () => {
+  const [summary, setSummary] = useState({
+    totalEmployees: 0,
+    totalDepartments: 0,
+    leaveApplied: 0,
+    leavePending: 0,
+    leaveApproved: 0,
+    leaveRejected: 0,
+  });
+
+  useEffect(() => {
+    const fetchSummary = async () => {
+      try {
+          const token = localStorage.getItem("token");
+        const res = await fetch("http://localhost:3000/admin/summary", {
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        });
+
+        const data = await res.json();
+        setSummary(data);
+      } catch (error) {
+        console.error("Failed to fetch summary:", error);
+      }
+    };
+
+    fetchSummary();
+  }, []);
+
   return (
     <div className="admin-summary-container">
       <h2>Dashboard Overview</h2>
       <div className="dashboard-topCard">
-        <SummaryCard icon={<FaUsers />} text="total employees" number={24} />
-        <SummaryCard icon={<FaBuilding />} text="total department" number={5} />
-        <SummaryCard icon={<FaMoneyBill />} text="monthly pay" number={50000} />
+        <SummaryCard
+          icon={<FaUsers />}
+          text="Total Employees"
+          className="emp-card"
+          number={summary.totalEmployees}
+        />
+        <SummaryCard
+          icon={<FaBuilding />}
+          text="Total Departments"
+          className="dept-card"
+          number={summary.totalDepartments}
+        />
       </div>
-      <h2>Leave details</h2>
-      <div className="leave-detailsCard">
-        <SummaryCard icon={<FaCheckCircle />} text="Leave Approved" number={20} />
-        <SummaryCard icon={<FaFileAlt />} text="Leave Applied" number={9} />
-        <SummaryCard icon={<FaTimesCircle />} text="Leave Rejected" number={6} />
-        <SummaryCard icon={<FaClock />} text="Leave Pending" number={4} />
-      </div>
-      {/* <div className="summary-cards">
-        <div className="card card-green">
-          <FaUsers className="card-icon" />
-          <div>
-            <p>Total Employees</p>
-            <h3>4</h3>
-          </div>
-        </div>
-
-        <div className="card card-yellow">
-          <FaBuilding className="card-icon" />
-          <div>
-            <p>Total Departments</p>
-            <h3>3</h3>
-          </div>
-        </div>
-
-        <div className="card card-red">
-          <FaMoneyBill className="card-icon" />
-          <div>
-            <p>Monthly Pay</p>
-            <h3>$1900</h3>
-          </div>
-        </div>
-      </div>
-
       <h2>Leave Details</h2>
-      <div className="summary-cards">
-        <div className="card card-blue">
-          <FaFileAlt className="card-icon" />
-          <div>
-            <p>Leave Applied</p>
-            <h3>2</h3>
-          </div>
-        </div>
-
-        <div className="card card-success">
-          <FaCheckCircle className="card-icon" />
-          <div>
-            <p>Leave Approved</p>
-            <h3>2</h3>
-          </div>
-        </div>
-
-        <div className="card card-warning">
-          <FaClock className="card-icon" />
-          <div>
-            <p>Leave Pending</p>
-            <h3>1</h3>
-          </div>
-        </div>
-
-        <div className="card card-danger">
-          <FaTimesCircle className="card-icon" />
-          <div>
-            <p>Leave Rejected</p>
-            <h3>1</h3>
-          </div>
-        </div>
-      </div> */}
+      <div className="leave-detailsCard">
+        <SummaryCard
+          icon={<FaFileAlt />}
+          text="Leave Applied"
+          className="applied-card"
+          number={summary.leaveApplied}
+        />
+        <SummaryCard
+          icon={<FaClock />}
+          text="Leave Pending"
+          className="pending-card"
+          number={summary.leavePending}
+        />
+        <SummaryCard
+          icon={<FaCheckCircle />}
+          text="Leave Approved"
+          className="approved-card"
+          number={summary.leaveApproved}
+        />
+        <SummaryCard
+          icon={<FaTimesCircle />}
+          text="Leave Rejected"
+          className="rejected-card"
+          number={summary.leaveRejected}
+        />
+      </div>
     </div>
   );
 };

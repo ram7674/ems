@@ -3,7 +3,7 @@ import "./AdminSidebar.css";
 
 const AdminSidebar = () => {
   return (
-    <div className="sidebar bg-dark text-white p-3 vh-100">
+    <div className="sidebar bg-light text-white p-3 vh-100">
       <div className="brand mb-4 fs-4 fw-bold">EMS</div>
       <ul className="nav flex-column">
         <li className="nav-item">
@@ -11,7 +11,7 @@ const AdminSidebar = () => {
             to="/admin-dashboard"
             end
             className={({ isActive }) =>
-              `nav-link ${isActive ? "active text-primary fw-bold" : "text-white"}`
+              `nav-link ${isActive ? "active fw-bold" : "text-white"}`
             }
           >
             🏠 Dashboard
@@ -22,7 +22,7 @@ const AdminSidebar = () => {
           <NavLink
             to="employees"
             className={({ isActive }) =>
-              `nav-link ${isActive ? "active text-primary fw-bold" : "text-white"}`
+              `nav-link ${isActive ? "active fw-bold" : "text-white"}`
             }
           >
             👥 Employees
@@ -33,7 +33,7 @@ const AdminSidebar = () => {
           <NavLink
             to="departments"
             className={({ isActive }) =>
-              `nav-link ${isActive ? "active text-primary fw-bold" : "text-white"}`
+              `nav-link ${isActive ? "active fw-bold" : "text-white"}`
             }
           >
             🏢 Departments
@@ -44,7 +44,7 @@ const AdminSidebar = () => {
           <NavLink
             to="leaves"
             className={({ isActive }) =>
-              `nav-link ${isActive ? "active text-primary fw-bold" : "text-white"}`
+              `nav-link ${isActive ? "active fw-bold" : "text-white"}`
             }
           >
             📅 Leaves
@@ -55,7 +55,7 @@ const AdminSidebar = () => {
           <NavLink
             to="/admin-dashboard/salary/add"
             className={({ isActive }) =>
-              `nav-link ${isActive ? "active text-primary fw-bold" : "text-white"}`
+              `nav-link ${isActive ? "active fw-bold" : "text-white"}`
             }
           >
             💰 Salary
@@ -64,9 +64,9 @@ const AdminSidebar = () => {
 
         <li className="nav-item">
           <NavLink
-            to="settings"
+            to="admin-settings"
             className={({ isActive }) =>
-              `nav-link ${isActive ? "active text-primary fw-bold" : "text-white"}`
+              `nav-link ${isActive ? "active fw-bold" : "text-white"}`
             }
           >
             ⚙️ Settings

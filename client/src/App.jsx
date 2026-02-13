@@ -25,6 +25,12 @@ import EmployeeDashboard from "./pages/EmployeeDashboard/EmployeeDashboard.jsx";
 import EmployeeSummeryCard from "./components/EmployeeSummeryCard/EmployeeSummeryCard.jsx";
 import EmpProfile from "./components/EmpProfile/EmpProfile.jsx";
 import EmpLeave from "./components/EmpLeave/EmpLeave.jsx";
+import EmpLeaveAdd from "./components/EmpLeave/EmpLeaveAdd.jsx";
+import LeaveView from "./components/Leaves/LeaveView.jsx";
+import AdminEmployeeLeave from "./components/Leaves/AdminEmployeeLeave.jsx";
+import EmpSalaryView from "./components/EmpLeave/EmpSalaryView.jsx";
+import EmpSettings from "./components/EmpSettings/Settings.jsx";
+import AdminSettings from "./components/AdminSettings/Settings.jsx";
 
 function App() {
   return (
@@ -50,7 +56,10 @@ function App() {
 
           {/* department */}
           <Route path="departments" element={<Department />} />
-          <Route path="departments/add-departments" element={<DepartmentAdd />} />
+          <Route
+            path="departments/add-departments"
+            element={<DepartmentAdd />}
+          />
           <Route path="departments/:id" element={<EditDepartment />} />
 
           <Route path="employees" element={<Employees />} />
@@ -62,26 +71,29 @@ function App() {
           <Route path="salary/add" element={<AddSalary />} />
 
           <Route path="leaves" element={<Leaves />} />
+          <Route path="leave/view/:id" element={<LeaveView />} />
+          <Route path="emp-leave/:id" element={<AdminEmployeeLeave />} />
+          <Route path="admin-settings" element={<AdminSettings/>} />
         </Route>
 
         {/* employees rolebase routes its access employees & admins also */}
-        <Route 
-          path="/employee-dashboard" 
+        <Route
+          path="/employee-dashboard"
           element={
             <PrivateRoute>
-              <RolebaseRoute requiredRole = {[ "Employee" , "admin"]} >
+              <RolebaseRoute requiredRole={["Employee", "admin"]}>
                 <EmployeeDashboard />
               </RolebaseRoute>
             </PrivateRoute>
-          } 
+          }
         >
-
           <Route index element={<EmployeeSummeryCard />} />
           <Route path="emp-profile/:id" element={<EmpProfile />} />
           <Route path="emp-leave" element={<EmpLeave />} />
-
+          <Route path="emp-leave/add-leave" element={<EmpLeaveAdd />} />
+          <Route path="emp-salary/:id" element={<EmpSalaryView />} />
+          <Route path="emp-settings" element={<EmpSettings />} />
         </Route>
-
       </Routes>
     </BrowserRouter>
   );

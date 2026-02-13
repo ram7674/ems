@@ -31,6 +31,7 @@ const Employees = () => {
 
           const data = res.data.employees.map((emp) => ({
             id: emp.id,
+            userId: emp.userId,
             sno: sno++,
             user_name: emp.name,
             profile_img: emp.image,
@@ -54,7 +55,7 @@ const Employees = () => {
 
   const handleFilter = (e) => {
     const Records = employees.filter((emp) =>
-      emp.user_name.toLowerCase().includes(e.target.value.toLowerCase())
+      emp.user_name.toLowerCase().includes(e.target.value.toLowerCase()),
     );
     setFilteredEmployees(Records);
   };
@@ -64,13 +65,13 @@ const Employees = () => {
     {
       name: "S No",
       selector: (row) => row.sno,
-      width: "12%",
+      width: "8%",
     },
     {
       name: "Name",
       selector: (row) => row.user_name,
       sortable: true,
-       width: "12%",
+      width: "12%",
     },
     {
       name: "Profile",
@@ -85,22 +86,25 @@ const Employees = () => {
           style={{ width: "50px", height: "50px", borderRadius: "50%" }}
         />
       ),
-       width: "12%",
+      width: "12%",
+      style:{
+        margin: "5px 0px",
+      },
     },
     {
       name: "DOB",
       selector: (row) => row.dob,
-       width: "12%",
+      width: "15%",
     },
     {
       name: "Department",
       selector: (row) => row.dep_name,
-       width: "12%",
+      width: "15%",
     },
     {
       name: "Action",
-      cell: (row) => <EmployeeButtons id={row.id} />,
-       width: "40%",
+      cell: (row) => <EmployeeButtons id={row.id} userId={row.userId} />,
+      width: "30%",
     },
   ];
 
@@ -112,24 +116,24 @@ const Employees = () => {
         <div className="container-fluid mt-4">
           <div className="department-container">
             {/* Header section */}
-            <div className="row mb-3">
+            <div className="row">
               <div className="col-12 d-flex justify-content-between align-items-center">
-                <h3 className="text-primary">Manage Employees</h3>
+                <h3 className="manage-tit">Manage Employees</h3>
 
                 {/* Button to navigate to add department form */}
                 <Link to="/admin-dashboard/employees/add-employees">
-                  <button className="btn btn-primary">Add New Employee</button>
+                  <button className="add-emp-btn">Add New Employee</button>
                 </Link>
               </div>
             </div>
 
             {/* Search bar UI (not functional yet) */}
-            <div className="row mb-4">
+            <div className="row emp-search-card">
               <div className="col-12 col-md-6">
                 <input
                   type="text"
-                  className="form-control"
-                  placeholder="🔍 Search by employees"
+                  className="emp-form-control"
+                  placeholder="🔍 Search by employee name"
                   onChange={handleFilter}
                 />
               </div>

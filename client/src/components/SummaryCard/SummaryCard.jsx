@@ -1,9 +1,9 @@
 import React from 'react';
 import './SummaryCard.css';
 
-const SummaryCard = ({ icon, text, number }) => {
+const SummaryCard = ({ icon, text, number, className }) => {
   return (
-    <div className="summary-card">
+    <div className={`summary-card ${className}`}>
       <div className="icon-container">
         {icon}
       </div>

@@ -58,8 +58,8 @@ const EmpProfile = () => {
                   <td>{new Date(employees.dob).toLocaleDateString("en-GB")}</td>
                 </tr>
                 <tr className="row-blue">
-                  <th>Password</th>
-                  <td>{employees.password}</td>
+                  {/* <th>Password</th>
+                  <td>{employees.password}</td> */}
                   <th>Gender</th>
                   <td>{employees.gender}</td>
                 </tr>

@@ -45,7 +45,7 @@ const EmployeeSidebar = () => {
 
         <li className="nav-item">
           <NavLink
-            to="salary"
+            to={`emp-salary/${user.id}`}
             className={({ isActive }) =>
               `nav-link ${isActive ? "active text-primary fw-bold" : "text-white"}`
             }
@@ -56,7 +56,7 @@ const EmployeeSidebar = () => {
 
          <li className="nav-item">
           <NavLink
-            to="settings"
+            to="emp-settings"
             className={({ isActive }) =>
               `nav-link ${isActive ? "active text-primary fw-bold" : "text-white"}`
             }

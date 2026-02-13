@@ -1,7 +1,81 @@
-.department-container{
+.department-container {
   position: fixed;
   right: 0;
-  top: 5rem;
-  width: 84%;
-  padding: 20px;
+  width: 90%;
+  height: 100vw;
+  background-color: rgb(238, 249, 255);
+  padding: 81px 52px 0px 128px;
+}
+
+.manage-tit {
+  color: #211f1f;
+}
+
+.add-emp-btn {
+  background: #43996e;
+  height: 47px;
+  width: 181px;
+  border-radius: 31px;
+  border: none;
+  color: white;
+}
+
+.emp-search-card {
+  padding: 22px 0px 50px;
+}
+
+.emp-form-control {
+  display: block;
+    width: 55%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    border-radius: 20px;
+    border: none;
+}
+
+.emp-form-control:focus {
+  border-color: transparent !important;
+  box-shadow: none;
+}
+
+.sno-column{
+  color: green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+
+
+/* employee buttons css */
+.emp-edit{
+    width: 68px;
+    height: 35px;
+    border: none;
+    border-radius: 7px;
+    background: green;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.edit-btn{
+  background:  #4271A1;
+}
+
+.view-btn{
+  background: #47B59F;
+}
+
+.salary-btn{
+  background: #53B85D;
+}
+
+.leave-btn{
+  background: #4776B5;
 }

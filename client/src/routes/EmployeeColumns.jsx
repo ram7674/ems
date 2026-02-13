@@ -1,5 +1,6 @@
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
+import '../assets/styles/Department.css'
 
 //fetch the department
 export const Fetchdepartment = async () => {
@@ -48,15 +49,15 @@ export const getEmployees = async (id) => {
 };
 
 
-export const EmployeeButtons = ({id}) => {
+export const EmployeeButtons = ({id, userId }) => {
     const navigate = useNavigate();
 
   return (
-    <div className="flex gap-2">
-      <button className="btn btn-primary px-3 py-1" onClick={() => navigate(`/admin-dashboard/employees/edit/${id}`) }>Edit</button>
-      <button className="btn btn-danger px-3 m-1 py-1" onClick={() => navigate(`/admin-dashboard/employees/view/${id}`)}>view</button>
-      <button className="btn btn-success px-3 m-1 py-1" onClick={()=> navigate(`/admin-dashboard/employees/salary/${id}`)} >salary</button>
-      <button className="btn btn-primary px-3 py-1">leaves</button> 
+    <div className="d-flex gap-2">
+      <button className="emp-edit edit-btn px-3 py-1" onClick={() => navigate(`/admin-dashboard/employees/edit/${id}`) }>Edit</button>
+      <button className="emp-edit view-btn px-3 py-1" onClick={() => navigate(`/admin-dashboard/employees/view/${id}`)}>view</button>
+      <button className="emp-edit salary-btn px-3 py-1" onClick={()=> navigate(`/admin-dashboard/employees/salary/${id}`)} >salary</button>
+      <button className="emp-edit leave-btn px-3 py-1" onClick={()=> navigate(`/admin-dashboard/emp-leave/${userId}`)}>leaves</button> 
     </div>
   );
 };

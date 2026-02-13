@@ -27,18 +27,86 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  text-align: left;
 }
 
 .summary-text {
-  font-size: 14px;
+  font-size: 18px;
   color: #555;
   margin: 0;
 }
 
 .summary-number {
-  font-size: 22px;
+  font-size: 30px;
   font-weight: bold;
   color: #1a1a1a;
   margin: 0;
 }
+
+
+.emp-card .icon-container {
+    color: #ffffff;
+    background: #37A15A;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.dept-card .icon-container {
+    color: #ffffff;
+    background: #2A7B9B;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.applied-card .icon-container {
+    color: #ffffff;
+    background: #427BC7;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pending-card .icon-container {
+    color: #ffffff;
+    background: #D9CC55;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.approved-card .icon-container {
+    color: #ffffff;
+    background: #61C98C;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rejected-card .icon-container {
+    color: #ffffff;
+    background: #CC5252;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+

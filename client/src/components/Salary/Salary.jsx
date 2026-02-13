@@ -105,7 +105,7 @@ const AddSalary = () => {
       <div className="row justify-content-center">
         <div className="col-10 card shadow-sm p-3">
           <div className="col-12 text-center mb-3">
-            <h4 className="fw-bold">Add Salary</h4>
+            <h4 className="fw-bold">Add Employees Salary</h4>
           </div>
 
           <form

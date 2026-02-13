@@ -91,7 +91,7 @@ const getEmployees = async (req, res) => {
   try {
     const [employees] = await db.execute(`
       SELECT 
-        employees.*, 
+        employees.*,
         users.name AS name, 
         users.profile_image AS image,
         employees.dob AS dob,
@@ -309,8 +309,6 @@ const fetchEmployeesByDepId = async (req, res) => {
       .json({ success: false, error: "get employeesbyDepId server error" });
   }
 };
-
-
 
 
 // Export multer middleware and controller

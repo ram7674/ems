@@ -2,7 +2,7 @@
 .sidebar {
   width: 240px;
   height: 100vh;
-  background: linear-gradient(180deg, #1f2b52, #1a1f38);
+  background: linear-gradient(180deg, #1f2b52, #323A78);
   padding: 1.5rem 1rem;
   color: #fff;
   box-shadow: 2px 0 10px rgba(0, 0, 0, 0.08);
@@ -60,7 +60,7 @@
 
 /* Active (optional - use with NavLink) */
 .sidebar ul li a.active {
-  background-color: #3b4d73;
+  background-color: #010101;
   color: #fff;
   font-weight: 600;
 }

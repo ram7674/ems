@@ -69,5 +69,39 @@ const getSalaries = async (req, res) => {
   }
 };
 
+const getMySalary = async (req, res) => {
+  try {
+    const userId = req.user.id;
+
+    // Step 1: find employee id from user id
+    const [empRows] = await db.execute(
+      "SELECT id FROM employees WHERE userId = ?",
+      [userId]
+    );
+
+    if (empRows.length === 0) {
+      return res.json({ success: true, salaries: [] });
+    }
+
+    const employeeId = empRows[0].id;
+
+    // Step 2: fetch salary using employee id
+    const [salaries] = await db.execute(
+      `SELECT id, employee_id, basic_salary, allowance, deductions, net_salary, pay_date
+       FROM salaries
+       WHERE employee_id = ?
+       ORDER BY pay_date DESC`,
+      [employeeId]
+    );
+
+    res.json({ success: true, salaries });
+
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({ success: false, message: "Server error" });
+  }
+};
+
+
 // Export multer middleware and controller
-export { addSalary, getSalaries };
+export { addSalary, getSalaries, getMySalary };
