@@ -1,13 +1,31 @@
 .select-items {
-    width: 100%;
-    border: 1px solid #d6d6d6;
-    padding: 6px;
-    border-radius: 5px;
+  width: 100%;
+  border: 1px solid #d6d6d6;
+  padding: 6px;
+  border-radius: 5px;
 }
 .emp-mainCard {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    padding-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding-top: 50px;
+  background: rgb(238, 249, 255);
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.add-emp-btn {
+  background-color: #2f3f73;
+}
+
+.add-form-card {
+  padding: 10px;
+}
+
+.add-emp-tit {
+  font-size: 24px;
+  color: #211f1f;
 }

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import axios from "axios";
+import "./AddSalary.css";
 import { Fetchdepartment, getEmployees } from "../../routes/EmployeeColumns";
 
 const AddSalary = () => {
@@ -103,9 +104,9 @@ const AddSalary = () => {
   return (
     <div className="container-fluid emp-mainCard">
       <div className="row justify-content-center">
-        <div className="col-10 card shadow-sm p-3">
+        <div className="col-10 card shadow-sm add-emp-sal-card">
           <div className="col-12 text-center mb-3">
-            <h4 className="fw-bold">Add Employees Salary</h4>
+            <h4 className="add-salary-tit">Add Employees Salary</h4>
           </div>
 
           <form
@@ -205,7 +206,7 @@ const AddSalary = () => {
               </div>
             </div>
 
-            <button type="submit" className="btn btn-primary w-100 fw-bold">
+            <button type="submit" className="add-sal-btn w-100">
               Save Salary
             </button>
           </form>

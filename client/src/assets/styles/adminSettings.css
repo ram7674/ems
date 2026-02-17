@@ -1,0 +1,19 @@
+.admin-set-card{
+    width: 361px !important;
+}
+.admin-title{
+    font-size: 25px;
+    color: #211f1f;
+    font-weight: 600;
+    margin-bottom: 24px;
+    text-align: center;
+}
+.admin-btn{
+    background: #2f3f73;
+    height: 47px;
+    width: 181px;
+    border-radius: 31px;
+    border: none;
+    color: white;
+    font-size: 18px;
+}

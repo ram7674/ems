@@ -2,6 +2,7 @@ import axios from "axios";
 import React, { useEffect, useState } from "react";
 import DataTable from "react-data-table-component";
 import { Link } from "react-router-dom";
+import '../../assets/styles/EmpLeaves.css'
 
 const EmpLeave = () => {
   const [leaves, setLeaves] = useState([]);
@@ -68,9 +69,9 @@ const EmpLeave = () => {
       <div className="department-container">
         <div className="row mb-3">
           <div className="col-12 d-flex justify-content-between align-items-center">
-            <h3 className="text-primary">Manage Leaves</h3>
+            <h3 className="emp-leave-tit">Manage Leaves</h3>
             <Link to="/employee-dashboard/emp-leave/add-leave">
-              <button className="btn btn-primary">Add New Leave</button>
+              <button className="emp-leave-btn">Add New Leave</button>
             </Link>
           </div>
         </div>
@@ -79,7 +80,7 @@ const EmpLeave = () => {
           <div className="col-12 col-md-6">
             <input
               type="text"
-              className="form-control"
+              className="emp-form-control"
               placeholder="🔍 Search by Status"
               onChange={handleFilter}
             />

@@ -75,7 +75,7 @@ const EditDepartment = () => {
             <div className="col-sm-10 col-md-8 col-lg-4">
               <div className="card shadow-sm">
                 <div className="card-body">
-                  <h4 className="mb-4 fw-bold">Edit Department</h4>
+                  <h4 className="edit-dept-title">Edit Department</h4>
                   <form onSubmit={handleSubmit}>
                     <div className="mb-3">
                       <label className="form-label">Department Name</label>
@@ -105,7 +105,7 @@ const EditDepartment = () => {
 
                     <button
                       type="submit"
-                      className="btn btn-primary w-100 fw-bold"
+                      className="edit-depart"
                     >
                      Edit Department
                     </button>

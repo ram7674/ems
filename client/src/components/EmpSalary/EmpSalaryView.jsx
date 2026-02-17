@@ -1,5 +1,5 @@
 import React from "react";
-import "../../assets/styles/Department.css";
+import "../../assets/styles/EmployeeSalary.css";
 import DataTable from "react-data-table-component";
 import axios from "axios";
 import { useState } from "react";
@@ -61,7 +61,7 @@ const EmpSalaryView = () => {
     },
     {
       name: "Employee_Id",
-      selector: (row) => row.id, // 👈
+      selector: (row) => row.id,
       sortable: true,
       width: "20%",
     },
@@ -102,7 +102,7 @@ const EmpSalaryView = () => {
             {/* Header section */}
             <div className="row mb-3">
               <div className="col-12 d-flex justify-content-between align-items-center">
-                <h3 className="text-primary">Salary History</h3>
+                <h3 className="emp-salary-tit">Salary History</h3>
               </div>
             </div>
 

@@ -110,12 +110,12 @@ const SalaryView = () => {
             {/* Header section */}
             <div className="row mb-3">
               <div className="col-12 d-flex justify-content-between align-items-center">
-                <h3 className="text-primary">Salary History</h3>
+                <h3 className="salary-card-tit">Salary History</h3>
 
-                <div className="col-12 col-md-6">
+                <div className="col-12 col-md-6 salry-input-card">
                   <input
                     type="text"
-                    className="form-control"
+                    className="form-controls"
                     placeholder="🔍 Search by employees"
                     onChange={handleFilter}
                   />

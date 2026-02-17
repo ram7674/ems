@@ -32,20 +32,62 @@
     font-weight: 400;
     line-height: 1.5;
     border-radius: 20px;
-    border: none;
+    border: 2px solid rgb(238, 249, 255); 
 }
 
 .emp-form-control:focus {
-  border-color: transparent !important;
-  box-shadow: none;
+   outline: none;            
+  border: 2px solid #9db5d4;
+  box-shadow: 0 0 5px rgba(40, 167, 69, 0.3);
 }
 
-.sno-column{
-  color: green;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.form-controls{
+    width: 55%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    border-radius: 20px;
+    border: 2px solid rgb(238, 249, 255); 
 }
+
+.department-title{
+  font-size: 24px;
+  color: #211f1f;
+}
+
+.add-emp-btn{
+  background: #2f3f73;
+    height: 47px;
+    width: 181px;
+    border-radius: 31px;
+    border: none;
+    color: white;
+}
+
+.deb-edit-bts{
+  width: 68px;
+    height: 35px;
+    border: none;
+    border-radius: 7px;
+    background: #4271A1;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.deb-delete-bts{
+  width: 68px;
+    height: 35px;
+    border: none;
+    border-radius: 7px;
+    background: #C93030;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
 
 
 
@@ -79,3 +121,33 @@
 .leave-btn{
   background: #4776B5;
 }
+
+
+
+/* salary view css */
+.salary-card-tit{
+  font-size: 24px;
+  color: #211f1f;
+}
+
+.salry-input-card{
+  display: flex;
+  justify-content: flex-end;
+}
+
+.form-controls{
+    width: 55%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    border-radius: 20px;
+    border: 2px solid rgb(238, 249, 255); 
+}
+
+.form-controls:focus {
+  outline: none;                 /* remove default black outline */
+  border: 2px solid #9db5d4;     /* your new color (green example) */
+  box-shadow: 0 0 5px rgba(40, 167, 69, 0.3); /* soft glow */
+}
+

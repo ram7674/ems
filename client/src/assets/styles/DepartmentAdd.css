@@ -4,5 +4,22 @@
     align-items: center;
     height: 90vh;
     width: 100%;
+    background: rgb(238, 249, 255);
 }
 
+.edit-depart{
+    background: #2f3f73;
+    height: 47px;
+    width: 100%;
+    border-radius: 31px;
+    border: none;
+    color: white;
+}
+
+.edit-dept-title{
+    font-size: 25px;
+    color: #211f1f;
+    font-weight: 600;
+    margin-bottom: 24px;
+    text-align: center;
+}

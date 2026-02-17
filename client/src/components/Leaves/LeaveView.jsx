@@ -55,47 +55,47 @@ const LeaveView = () => {
   console.log("Leave status:", leave.status);
 
   return (
-    <div className="container mt-4">
+    <div className="container-fluid leaves-views-cont">
       <div className="leave-card shadow-sm">
-        <h4 className="mb-3 text-primary">Leave Details</h4>
+        <h4 className="leve-detials">Leave Details</h4>
 
         <div className="info-row">
-          <span>Name</span>
+          <span>Name:</span>
           <strong>{leave.name}</strong>
         </div>
 
         <div className="info-row">
-          <span>Employee ID</span>
+          <span>Employee ID:</span>
           <strong>{leave.employeeId}</strong>
         </div>
 
         <div className="info-row">
-          <span>Leave Type</span>
+          <span>Leave Type:</span>
           <strong>{leave.leave_type}</strong>
         </div>
 
         <div className="info-row">
-          <span>Reason</span>
+          <span>Reason:</span>
           <strong>{leave.reason}</strong>
         </div>
 
         <div className="info-row">
-          <span>From</span>
+          <span>From:</span>
           <strong>
             {new Date(leave.from_date).toLocaleDateString("en-IN")}
           </strong>
         </div>
 
         <div className="info-row">
-          <span>To</span>
+          <span>To:</span>
           <strong>
             {new Date(leave.to_date).toLocaleDateString("en-IN")}
           </strong>
         </div>
 
         <div className="info-row">
-          <span>Status</span>
-          <span className="badge bg-warning text-dark">
+          <span>Status:</span>
+          <span className="btn-status">
             {leave.status}
           </span>
         </div>
@@ -103,14 +103,14 @@ const LeaveView = () => {
         {leave.status === "Pending" && (
           <div className="mt-4 d-flex gap-2">
             <button
-              className="btn btn-success"
+              className="approved-btn"
               onClick={() => updateStatus("approved")}
             >
               Accept
             </button>
 
             <button
-              className="btn btn-danger"
+              className="danger-btn"
               onClick={() => updateStatus("rejected")}
             >
               Reject

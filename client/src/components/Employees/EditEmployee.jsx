@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import axios from "axios";
 import { Fetchdepartment } from "../../routes/EmployeeColumns";
+import '../../assets/styles/EditEmployee.css'
 
 const EditEmployee = () => {
   const { id } = useParams();
@@ -86,9 +87,9 @@ const EditEmployee = () => {
       ) : (
         <div className="container-fluid emp-mainCard">
           <div className="row justify-content-center">
-            <div className="col-10 card shadow-sm p-3">
+            <div className="col-10 card edit-cards-cont">
               <div className="col-12 text-center mb-3">
-                <h4 className="fw-bold">Edit Employee</h4>
+                <h4 className="edit-cads-tit">Edit Employee</h4>
               </div>
 
               <form onSubmit={handleSubmit} className="row g-4 justify-content-center" encType="multipart/form-data">
@@ -195,7 +196,7 @@ const EditEmployee = () => {
                   </div>
                 </div>
 
-                <button type="submit" className="btn btn-primary w-100 fw-bold">
+                <button type="submit" className="edit-emp-btn w-100">
                   Update Employee
                 </button>
               </form>

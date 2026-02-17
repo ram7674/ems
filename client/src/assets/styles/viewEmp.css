@@ -1,52 +1,103 @@
-label {
-    color: black;
-}
-p {
-    color: black;
-}
-
+/* Premium Profile Styles */
 .emp-container {
+  padding: 60px 0px;
+  background: rgb(238, 249, 255);
+  min-height: 100vh;
   display: flex;
-  justify-content:center;
+  justify-content: center;
   align-items: center;
-  width: 100vh;
-  height: 100vh;
 }
 
-.employee-table {
-  width: 70% !important;
+.employee-card-v2 {
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+  max-width: 850px;
+  margin: 0 auto;
+  border: 1px solid rgba(0,0,0,0.03);
+  overflow: hidden;
+ 
+}
+
+/* Header with a more modern, subtle glass effect */
+.card-header-v2 {
+  background: #1a237e; /* Deep Professional Blue */
+  height: 140px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-img-v2 {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 30px; /* Squircle looks more modern than a circle */
+  border: 6px solid #fff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
   position: absolute;
-  right: 120px;
+  bottom: -70px;
 }
 
-.employee-table th,
-.employee-table td {
-  vertical-align: middle;
+.profile-body {
+  padding: 90px 40px 40px;
+  text-align: center;
+}
+
+.emp-name {
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+  margin-top: -66px;
+}
+
+.emp-tagline {
+  color: #6c757d;
+  font-weight: 500;
+  background: #e8eaf6;
+  padding: 4px 16px;
+  border-radius: 50px;
+  display: inline-block;
+  font-size: 0.85rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 40px;
   text-align: left;
 }
 
-/* Row Colors */
-.row-pink {
-  background-color: #ffe6f0;
-}
-.row-green {
-  background-color: #e6ffe6;
-}
-.row-yellow {
-  background-color: #ffffe6;
-}
-.row-blue {
-  background-color: #e6f2ff;
-}
-.row-purple {
-  background-color: #f3e6ff;
-}
-.row-orange {
-  background-color: #fff0e6;
+.info-item {
+  padding: 15px;
+  border-radius: 16px;
+  transition: background 0.3s ease;
 }
 
-/* Hover effect - slightly darken */
-.employee-table tr:hover {
-  filter: brightness(0.95);
-  transition: all 0.3s ease;
+.info-item:hover {
+  background: #f8f9ff;
+}
+
+.info-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #9fa8da;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.info-value {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Modern Salary Highlight */
+.salary-highlight {
+  color: #2e7d32 !important;
+  font-family: 'Courier New', monospace;
 }

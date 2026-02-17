@@ -28,9 +28,9 @@ import EmpLeave from "./components/EmpLeave/EmpLeave.jsx";
 import EmpLeaveAdd from "./components/EmpLeave/EmpLeaveAdd.jsx";
 import LeaveView from "./components/Leaves/LeaveView.jsx";
 import AdminEmployeeLeave from "./components/Leaves/AdminEmployeeLeave.jsx";
-import EmpSalaryView from "./components/EmpLeave/EmpSalaryView.jsx";
-import EmpSettings from "./components/EmpSettings/Settings.jsx";
-import AdminSettings from "./components/AdminSettings/Settings.jsx";
+import EmpSalaryView from "./components/EmpSalary/EmpSalaryView.jsx";
+import EmpSettings from "./components/EmpSettings/EmpSettings.jsx";
+import AdminSettings from "./components/AdminSettings/AdminSettings.jsx";
 
 function App() {
   return (

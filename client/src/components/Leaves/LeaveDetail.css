@@ -1,12 +1,21 @@
-
+.leaves-cont-card{
+  background: rgb(238, 249, 255);
+  height: 100vh;
+}
+.leaves-views-cont{
+  background: rgb(238, 249, 255);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .leave-card {
-  max-width: 900px;
-  margin: 30px auto;
   background: #ffffff;
+  width: 400px;
   border-radius: 14px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
   padding: 30px;
-  margin-top: 100px;
 }
 
 .leave-title {
@@ -56,6 +65,21 @@
   font-weight: 500;
 }
 
+.btn-status{
+ width: 60px;
+  height: 30px;
+  border: none;
+  border-radius: 7px;
+  background: #BFB526;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
 /* Badges */
 .badge {
   padding: 4px 12px;
@@ -64,39 +88,51 @@
   font-weight: 600;
 }
 
-.badge.blue {
-  background: #e0f2fe;
-  color: #0369a1;
-}
-
-.badge.red {
-  background: #fee2e2;
-  color: #b91c1c;
-}
-
-/* Actions */
-.action-row {
-  margin-top: 20px;
-  display: flex;
-  gap: 15px;
-}
-
-.btn {
-  padding: 10px 26px;
-  border-radius: 8px;
+.pending-btn{
+  width: 68px;
+  height: 35px;
   border: none;
-  font-weight: 600;
-  cursor: pointer;
+  border-radius: 7px;
+  background: #BFB526;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
 }
 
-.btn.accept {
-  background: #22c55e;
-  color: #fff;
+.approved-btn{
+  width: 68px;
+  height: 35px;
+  border: none;
+  border-radius: 7px;
+  background: #53B85D;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
 }
 
-.btn.reject {
-  background: #ef4444;
-  color: #fff;
+.danger-btn{
+  width: 68px;
+  height: 35px;
+  border: none;
+  border-radius: 7px;
+  background: #C93030;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+.view-btn{
+  width: 68px;
+  height: 35px;
+  border: none;
+  border-radius: 7px;
+  background: #47B59F;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
 }
 
 
@@ -106,6 +142,47 @@
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  padding: 80px 0px 0px 250px;
+  padding: 108px 0px 0px 250px;
+}
+.manag-leaves-tit{
+  font-size: 25px;
+  color: #211f1f;
+  font-weight: 600;
+  margin-bottom: 33px;
+}
+
+
+
+
+
+
+/* leave view css */
+.leve-detials{
+  font-size: 25px;
+  color: #211f1f;
+  font-weight: 600;
+  margin-bottom: 33px;
+  text-align: center;
+}
+.info-row span{
+  font-weight: 700;
+}
+.info-row strong{
+  font-weight: 400px;
+}
+
+
+
+
+
+
+
+
+/* emp leaves details css */
+.emp-leave-det{
+  font-size: 25px;
+  color: #211f1f;
+  font-weight: 600;
+  margin-bottom: 33px;
 }
 

@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import axios from "axios";
+import "../../assets/styles/adminSettings.css";
 
 const EmpSettings = () => {
   const [formData, setFormData] = useState({
@@ -49,8 +50,8 @@ const EmpSettings = () => {
   return (
     <div className="container-fluid emp-mainCard">
       <div className="row justify-content-center">
-        <div className="col-12 col-md-6 col-lg-4 card shadow-sm p-4">
-          <h4 className="fw-bold text-center mb-3">Change Password</h4>
+        <div className="col-12 col-md-6 col-lg-4 card admin-set-card shadow-sm p-4">
+          <h4 className="admin-title text-center mb-3">Change Password</h4>
 
           <form className="row g-3" onSubmit={handleSubmit}>
             <div className="col-12">
@@ -90,7 +91,7 @@ const EmpSettings = () => {
             </div>
 
             <div className="col-12">
-              <button type="submit" className="btn btn-primary w-100 fw-bold">
+              <button type="submit" className="admin-btn w-100 fw-bold">
                 Change Password
               </button>
             </div>

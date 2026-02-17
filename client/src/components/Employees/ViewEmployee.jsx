@@ -35,55 +35,68 @@ const ViewEmployee = () => {
     <>
       {employees ? (
         <div className="container-fluid emp-container">
-          <div className="employee-table">
-            <h3 className="mb-4 text-center">Employee Details</h3>
-            <table className="table table-bordered ">
-              <tbody>
-                <tr className="row-pink">
-                  <th>Name</th>
-                  <td>{employees.employee_name}</td>
-                  <th>Employee ID</th>
-                  <td>{employees.employeeId}</td>
-                </tr>
-                <tr className="row-green">
-                  <th>Designation</th>
-                  <td>{employees.designation}</td>
-                  <th>Salary</th>
-                  <td>{employees.salary}</td>
-                </tr>
-                <tr className="row-yellow">
-                  <th>Email</th>
-                  <td>{employees.email}</td>
-                  <th>DOB</th>
-                  <td>{new Date(employees.dob).toLocaleDateString("en-GB")}</td>
-                </tr>
-                <tr className="row-blue">
-                 {/*  <th>Password</th>
-                  <td>{employees.password}</td> */}
-                  <th>Gender</th>
-                  <td>{employees.gender}</td>
-                </tr>
-                <tr className="row-purple">
-                  <th>Role</th>
-                  <td>{employees.role}</td>
-                  <th>Marital Status</th>
-                  <td>{employees.maritalStatus}</td>
-                </tr>
-                <tr className="row-orange">
-                  <th>Department</th>
-                  <td>{employees.depart_name}</td>
-                  <th>Uploaded Image</th>
-                  <td>
-                    <img
-                      src={`http://localhost:3000/uploads/${employees?.profile_img}`}
-                      alt="Uploaded"
-                      className="img-thumbnail"
-                      style={{ maxWidth: "120px" }}
-                    />
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+          <div className="employee-card-v2">
+            {/* Visual Header */}
+            <div className="card-header-v2">
+                <h2 className="emp-name text-capitalize">
+                  {employees.employee_name}
+                </h2>
+              <img
+                src={`http://localhost:3000/uploads/${employees?.profile_img}`}
+                alt="Profile"
+                className="profile-img-v2"
+              />
+            </div>
+
+            <div className="profile-body">
+              <div className="info-grid">
+                {/* Row 1 */}
+                <div className="info-item">
+                  <span className="info-label">ID Number</span>
+                  <span className="info-value">#{employees.employeeId}</span>
+                </div>
+                <div className="info-item">
+                  <span className="info-label">Email</span>
+                  <span className="info-value text-muted">
+                    {employees.email}
+                  </span>
+                </div>
+                <div className="info-item">
+                  <span className="info-label">Annual Salary</span>
+                  <span className="info-value salary-highlight">
+                    ₹{parseFloat(employees.salary).toLocaleString()}
+                  </span>
+                </div>
+                <div className="info-item">
+                  <span className="info-label">Designation</span>
+                  <span className="info-value text-muted">
+                    {employees.designation}
+                  </span>
+                </div>
+
+                {/* Row 2 */}
+                <div className="info-item">
+                  <span className="info-label">Department Name</span>
+                  <span className="info-value text-muted">
+                    {employees.depart_name}
+                  </span>
+                </div>
+                <div className="info-item">
+                  <span className="info-label">Date of Birth</span>
+                  <span className="info-value">
+                    {new Date(employees.dob).toLocaleDateString("en-GB")}
+                  </span>
+                </div>
+                <div className="info-item">
+                  <span className="info-label">Gender</span>
+                  <span className="info-value">{employees.gender}</span>
+                </div>
+                <div className="info-item">
+                  <span className="info-label">Status</span>
+                  <span className="info-value">{employees.maritalStatus}</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       ) : (

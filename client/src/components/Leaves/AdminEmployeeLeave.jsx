@@ -2,6 +2,7 @@ import axios from "axios";
 import React, { useEffect, useState } from "react";
 import DataTable from "react-data-table-component";
 import { useParams } from "react-router-dom";
+import "./LeaveDetail.css";
 
 const AdminEmployeeLeave = () => {
   const { id } = useParams();
@@ -58,7 +59,7 @@ const AdminEmployeeLeave = () => {
       name: "Status",
       cell: (row) => (
         <span
-          className={`badge bg-${
+          className={`badge emp-leave-btn bg-${
             row.status === "Approved"
               ? "success"
               : row.status === "Rejected"
@@ -75,7 +76,7 @@ const AdminEmployeeLeave = () => {
   return (
     <div className="container-fluid mt-4">
       <div className="department-container">
-      <h3 className="text-primary mb-3">Employee Leave Details</h3>
+      <h3 className="emp-leave-det">Employee Leave Details</h3>
 
       <DataTable
         columns={columns}

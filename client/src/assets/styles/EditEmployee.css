@@ -1,0 +1,18 @@
+.edit-cards-cont{
+  padding: 15px 28px;
+}
+
+.edit-cads-tit{
+  font-size: 24px;
+  color: #211f1f;
+}
+
+.edit-emp-btn{
+    background: #2f3f73;
+    height: 47px;
+    width: 181px;
+    border-radius: 31px;
+    border: none;
+    color: white;
+    font-size: 18px;
+}

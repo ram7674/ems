@@ -80,12 +80,12 @@ const EmployeeAdd = () => {
       <div className="row justify-content-center">
         <div className="col-10 card shadow-sm p-3">
           <div className="col-12 text-center mb-3">
-            <h4 className="fw-bold">Add New Employee</h4>
+            <h4 className="add-emp-tit">Add New Employee</h4>
           </div>
 
           <form
             onSubmit={handleSubmit}
-            className="row g-4 justify-content-center"
+            className="row add-form-card"
             encType="multipart/form-data"
           >
             {/* Left column */}
@@ -251,7 +251,7 @@ const EmployeeAdd = () => {
               </div>
             </div>
 
-            <button type="submit" className="btn btn-primary w-100 fw-bold">
+            <button type="submit" className="add-emp-btn w-100 fw-bold">
               Add Employee
             </button>
           </form>

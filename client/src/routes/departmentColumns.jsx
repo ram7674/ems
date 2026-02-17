@@ -1,22 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
-// export const columns = [
-//   {
-//     name: "S No",
-//     selector: (row) => row.sno,
-//   },
-//   {
-//     name: "Department Name",
-//     selector: (row) => row.dep_name,
-//     sortable: true,
-//   },
-//   {
-//     name: "Action",
-//     selector: (row) => row.action,
-//   },
-// ];
-
 export const DepartmentButtons = ({ id, onDepartmentDelete }) => {
   const navigate = useNavigate();
 
@@ -47,13 +31,13 @@ export const DepartmentButtons = ({ id, onDepartmentDelete }) => {
   return (
     <div className="flex gap-2">
       <button
-        className="btn btn-primary px-3 py-1"
+        className="deb-edit-bts"
         onClick={() => navigate(`/admin-dashboard/departments/${id}`)}
       >
         Edit
       </button>
       <button
-        className="btn btn-danger px-3 py-1"
+        className="deb-delete-bts"
         onClick={() => handleDelete(id)}
       >
         Delete

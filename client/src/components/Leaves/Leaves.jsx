@@ -76,7 +76,7 @@ const Leaves = () => {
       cell: (row) => (
         <Link
           to={`/admin-dashboard/leave/view/${row.id}`}
-          className="btn btn-sm btn-primary"
+          className="view-btn"
         >
           View
         </Link>
@@ -85,17 +85,17 @@ const Leaves = () => {
   ];
 
   return (
-    <div className="container-fluid mt-4">
+    <div className="container-fluid leaves-cont-card">
       <div className="row">
         <div className="col-12">
           <div className="card-leaves">
-            <div className="p-3 shadow-sm">
+            <div className="p-4 shadow-sm ">
               <div className="d-flex justify-content-between align-items-center mb-3">
-                <h4 className="text-primary mb-0">Manage Leaves</h4>
+                <h4 className="manag-leaves-tit mb-2">Manage Leaves</h4>
 
                 <div>
                   <button
-                    className={`btn btn-warning me-2 ${
+                    className={`pending-btn me-2 ${
                       activeTab === "pending" ? "fw-bold" : ""
                     }`}
                     onClick={() => setActiveTab("pending")}
@@ -104,7 +104,7 @@ const Leaves = () => {
                   </button>
 
                   <button
-                    className={`btn btn-success me-2 ${
+                    className={`approved-btn me-2 ${
                       activeTab === "approved" ? "fw-bold" : ""
                     }`}
                     onClick={() => setActiveTab("approved")}
@@ -113,7 +113,7 @@ const Leaves = () => {
                   </button>
 
                   <button
-                    className={`btn btn-danger ${
+                    className={`danger-btn ${
                       activeTab === "rejected" ? "fw-bold" : ""
                     }`}
                     onClick={() => setActiveTab("rejected")}

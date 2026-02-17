@@ -84,9 +84,9 @@ const Department = () => {
           <div className="department-container">
             <div className="row mb-3">
               <div className="col-12 d-flex justify-content-between align-items-center">
-                <h3 className="text-primary">Manage Departments</h3>
+                <h3 className="department-title">Manage Departments</h3>
                 <Link to="/admin-dashboard/departments/add-departments">
-                  <button className="btn btn-primary">Add New Department</button>
+                  <button className="add-emp-btn">Add New Department</button>
                 </Link>
               </div>
             </div>
@@ -95,7 +95,7 @@ const Department = () => {
               <div className="col-12 col-md-6">
                 <input
                   type="text"
-                  className="form-control"
+                  className="form-controls"
                   placeholder="🔍 Search by Department"
                   onChange={handleFilter}
                 />

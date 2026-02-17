@@ -1,0 +1,52 @@
+.emp-form-control {
+  display: block;
+    width: 55%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    border-radius: 20px;
+    border: 2px solid rgb(238, 249, 255); 
+}
+
+.emp-form-control:focus {
+   outline: none;            
+  border: 2px solid #9db5d4;
+  box-shadow: 0 0 5px rgba(40, 167, 69, 0.3);
+}
+
+.emp-leave-tit{
+    font-size: 25px;
+    color: #211f1f;
+    font-weight: 600;
+    margin-bottom: 33px;
+}
+
+.emp-leave-btn{
+    background: #2f3f73;
+    height: 47px;
+    width: 181px;
+    border-radius: 31px;
+    border: none;
+    color: white;
+}
+
+
+
+
+/* leave add card */
+.leave-add-titl{
+     font-size: 25px;
+    color: #211f1f;
+    font-weight: 600;
+    margin-bottom: 33px;
+}
+
+.leave-sub-btn{
+    background: #2f3f73;
+    height: 47px;
+    width: 181px;
+    border-radius: 31px;
+    border: none;
+    color: white;
+}

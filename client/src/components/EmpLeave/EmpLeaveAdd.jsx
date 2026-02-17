@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
+import '../../assets/styles/EmpLeaves.css'
 
 const EmpLeaveAdd = () => {
 
@@ -46,7 +47,7 @@ const EmpLeaveAdd = () => {
     <div className="container-fluid emp-mainCard">
       <div className="row justify-content-center">
         <div className="col-10 col-md-8 card shadow-sm p-4">
-          <h4 className="fw-bold text-center mb-3">Request for Leave</h4>
+          <h4 className="leave-add-titl text-center mb-3">Request for Leave</h4>
 
           <form onSubmit={handleSubmit} className="row g-3">
             <div className="col-md-6">
@@ -100,7 +101,7 @@ const EmpLeaveAdd = () => {
             <div className="col-12">
               <button
                 type="submit"
-                className="btn btn-primary w-100 fw-bold"
+                className="leave-sub-btn w-100"
               >
                 Leave Submit
               </button>
